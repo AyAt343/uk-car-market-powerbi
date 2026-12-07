@@ -23,12 +23,12 @@
                       "Entity": "Registrations"
                     }
                   },
-                  "Property": "Registrations 2025 (M)"
+                  "Property": "Registrations 2025"
                 }
               },
-              "queryRef": "Registrations.Registrations 2025 (M)",
-              "nativeQueryRef": "Registrations 2025 (M)",
-              "displayName": "Registrations 2025 (M)"
+              "queryRef": "Registrations.Registrations 2025",
+              "nativeQueryRef": "Registrations 2025",
+              "displayName": "Registrations 2025"
             }
           ]
         }
