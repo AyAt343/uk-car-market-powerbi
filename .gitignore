@@ -1,0 +1,7 @@
+# Power BI project files that should not be committed
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# OS files
+.DS_Store
+Thumbs.db
