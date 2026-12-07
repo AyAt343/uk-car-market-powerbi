@@ -72,3 +72,32 @@ Nothing else is derived or imputed. No values were invented, estimated or adjust
   only and has no map.
 - Brand and model names are DVLA's own strings. They are not normalised beyond trimming spaces,
   so a rebadged model can appear under two makes.
+
+## Image credits
+
+All images come from Wikimedia Commons and are used under the licence stated below. The mock-ups in `docs/` crop and colour-grade the two photographs; the copies stored in `assets/` are unmodified.
+
+### Photographs
+
+| File | Source | Licence |
+|---|---|---|
+| `assets/photos/bmw-welt-night.jpg` | https://commons.wikimedia.org/wiki/File:BMW_Welt_Night.jpg | CC BY-SA 2.5 |
+| `assets/photos/light-trails.jpg` | https://commons.wikimedia.org/wiki/File:Wushan_Road_automobile_light_trails.jpg | CC BY-SA 3.0 |
+
+### Brand logos
+
+Used to identify the brands shown in the mock-ups. Logos are trademarks of their owners; they are reproduced here at low resolution for identification only.
+
+| Brand | File | Source | Licence |
+|---|---|---|---|
+| BMW | BMW.svg | https://commons.wikimedia.org/wiki/File:BMW.svg | Public domain |
+| Audi | Audi-Logo 2016.svg | https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg | Public domain |
+| Volkswagen | Volkswagen logo 2019.svg | https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg | Public domain |
+| Ford | Ford-Logo-Vector.svg | https://commons.wikimedia.org/wiki/File:Ford-Logo-Vector.svg | Public domain |
+| Mercedes-Benz | Mercedes-Benz (2025).svg | https://commons.wikimedia.org/wiki/File:Mercedes-Benz_(2025).svg | Public domain |
+| Toyota | Toyota logo.svg | https://commons.wikimedia.org/wiki/File:Toyota_logo.svg | Public domain |
+| Nissan | Nissan 2020 logo.svg | https://commons.wikimedia.org/wiki/File:Nissan_2020_logo.svg | Public domain |
+| Kia | KIA logo.svg | https://commons.wikimedia.org/wiki/File:KIA_logo.svg | Public domain |
+| Hyundai | Hyundai Motor Company logo.svg | https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg | Public domain |
+
+Vauxhall has no logo file on Wikimedia Commons, so the mock-up uses a letter monogram for that brand.
