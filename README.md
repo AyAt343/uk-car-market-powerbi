@@ -38,19 +38,25 @@ Full source, licence and cleaning rules: [data/README.md](data/README.md).
 A star schema. The fact table sits at one row per quarter, brand, model and fuel type.
 
 ```
-        Date                      Registrations                      Brand
-  ----------------        -----------------------------      ------------------
-  Date (date table)  <---  DateKey                      --->  BrandKey
-  Year                     BrandKey                            Brand
-  YearQuarter              ModelKey
-  Quarter                  FuelKey                            Model
-                           Units                        ------------------
-                                     |                    ModelKey, Model, Brand
-                                     |
-                     Fuel  <----------+---------->  Model
-                  ------------                       ------------
-                  FuelKey, Fuel, FuelGroup           ModelKey, Model, BrandKey
-                                                     LogoUrl (Image URL category)
+                     Date                            Brand
+              ------------------              ---------------------
+              Date  (date table)             BrandKey
+              Year                            Brand
+              Quarter                         LogoUrl  (Image URL)
+              YearQuarter
+                    |                                 |
+                    v                                 v
+              +---------------------------------------------+
+              |               Registrations                 |
+              |  DateKey  BrandKey  ModelKey  FuelKey  Units|
+              +---------------------------------------------+
+                    ^                                 ^
+                    |                                 |
+                  Fuel                              Model
+       ---------------------              ---------------------
+       FuelKey              1..*          ModelKey
+       Fuel                               Model
+       FuelGroup                          BrandKey
 ```
 
 Date is a daily calendar marked as the date table. Registration rows sit on the first day of
