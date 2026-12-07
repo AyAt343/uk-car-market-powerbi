@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "bBrandFuel",
   "position": {
-    "x": 648,
-    "y": 172,
-    "z": 8,
-    "width": 616,
-    "height": 228,
-    "tabOrder": 8
+    "x": 736,
+    "y": 256,
+    "z": 7,
+    "width": 518,
+    "height": 190,
+    "tabOrder": 7
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -28,7 +28,7 @@
               },
               "queryRef": "Fuel.FuelGroup",
               "nativeQueryRef": "FuelGroup",
-              "displayName": "Fuel"
+              "displayName": "FuelGroup"
             }
           ]
         },

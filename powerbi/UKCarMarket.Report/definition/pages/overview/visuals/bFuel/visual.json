@@ -1,16 +1,16 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "lBrandTrend",
+  "name": "bFuel",
   "position": {
-    "x": 16,
-    "y": 172,
+    "x": 736,
+    "y": 340,
     "z": 7,
-    "width": 616,
-    "height": 228,
+    "width": 518,
+    "height": 180,
     "tabOrder": 7
   },
   "visual": {
-    "visualType": "lineChart",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,15 +20,15 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Date"
+                      "Entity": "Fuel"
                     }
                   },
-                  "Property": "YearQuarter"
+                  "Property": "FuelGroup"
                 }
               },
-              "queryRef": "Date.YearQuarter",
-              "nativeQueryRef": "YearQuarter",
-              "displayName": "Quarter"
+              "queryRef": "Fuel.FuelGroup",
+              "nativeQueryRef": "FuelGroup",
+              "displayName": "FuelGroup"
             }
           ]
         },
@@ -48,21 +48,6 @@
               "queryRef": "Registrations.Registrations",
               "nativeQueryRef": "Registrations",
               "displayName": "Registrations"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Registrations"
-                    }
-                  },
-                  "Property": "Registrations LY"
-                }
-              },
-              "queryRef": "Registrations.Registrations LY",
-              "nativeQueryRef": "Registrations LY",
-              "displayName": "Last year"
             }
           ]
         }
@@ -75,7 +60,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quarterly registrations vs last year'"
+                  "Value": "'Registrations by fuel type'"
                 }
               }
             }

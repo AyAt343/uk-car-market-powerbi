@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "cShare",
   "position": {
-    "x": 640,
-    "y": 68,
-    "z": 5,
-    "width": 296,
-    "height": 88,
-    "tabOrder": 5
+    "x": 337,
+    "y": 156,
+    "z": 3,
+    "width": 295,
+    "height": 84,
+    "tabOrder": 3
   },
   "visual": {
     "visualType": "card",
@@ -41,7 +41,20 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Market share'"
+                  "Value": "'SHARE OF MARKET'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "tBrands",
   "position": {
-    "x": 16,
-    "y": 412,
-    "z": 9,
-    "width": 1248,
-    "height": 292,
-    "tabOrder": 9
+    "x": 26,
+    "y": 536,
+    "z": 8,
+    "width": 1228,
+    "height": 158,
+    "tabOrder": 8
   },
   "visual": {
     "visualType": "tableEx",
@@ -28,7 +28,22 @@
               },
               "queryRef": "Brand.Brand",
               "nativeQueryRef": "Brand",
-              "displayName": "Brand"
+              "displayName": "BRAND"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Brand"
+                    }
+                  },
+                  "Property": "LogoUrl"
+                }
+              },
+              "queryRef": "Brand.LogoUrl",
+              "nativeQueryRef": "LogoUrl",
+              "displayName": "LOGO"
             },
             {
               "field": {
@@ -104,7 +119,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Brands ranked by registrations'"
+                  "Value": "'Brands'"
                 }
               }
             }

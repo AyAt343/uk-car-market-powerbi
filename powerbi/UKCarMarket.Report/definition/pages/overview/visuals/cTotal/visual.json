@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "cYoY",
+  "name": "cTotal",
   "position": {
-    "x": 328,
-    "y": 68,
-    "z": 4,
-    "width": 296,
-    "height": 88,
-    "tabOrder": 4
+    "x": 26,
+    "y": 240,
+    "z": 2,
+    "width": 295,
+    "height": 84,
+    "tabOrder": 2
   },
   "visual": {
     "visualType": "card",
@@ -23,12 +23,12 @@
                       "Entity": "Registrations"
                     }
                   },
-                  "Property": "YoY %"
+                  "Property": "Registrations (M)"
                 }
               },
-              "queryRef": "Registrations.YoY %",
-              "nativeQueryRef": "YoY %",
-              "displayName": "YoY %"
+              "queryRef": "Registrations.Registrations (M)",
+              "nativeQueryRef": "Registrations (M)",
+              "displayName": "Registrations (M)"
             }
           ]
         }
@@ -41,7 +41,20 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Change vs last year'"
+                  "Value": "'TOTAL REGISTRATIONS'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "tbTitle",
+  "name": "tbHero",
   "position": {
-    "x": 16,
-    "y": 8,
+    "x": 26,
+    "y": 40,
     "z": 1,
-    "width": 1000,
-    "height": 48,
+    "width": 660,
+    "height": 150,
     "tabOrder": 1
   },
   "visual": {
@@ -19,11 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "UK Car Market - New Registrations",
+                    "value": "UK CAR MARKET",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "20pt",
-                      "color": "#111827"
+                      "fontSize": "9pt",
+                      "color": "#2F7BFF"
                     }
                   }
                 ]
@@ -31,11 +31,23 @@
               {
                 "textRuns": [
                   {
-                    "value": "Great Britain, 2001 Q1 to 2026 Q2 - 56.7 million first registrations, DVLA / DfT",
+                    "value": "New vehicle registrations",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "26pt",
+                      "color": "#F4F7FA"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "2001 - 2025  |  DVLA / DfT open data  |  every new car registered in Great Britain",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
-                      "color": "#6B7280"
+                      "color": "#96A4B2"
                     }
                   }
                 ]

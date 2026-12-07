@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "cElectrified",
+  "name": "cTop",
   "position": {
-    "x": 952,
-    "y": 68,
-    "z": 6,
-    "width": 296,
-    "height": 88,
-    "tabOrder": 6
+    "x": 648,
+    "y": 240,
+    "z": 4,
+    "width": 295,
+    "height": 84,
+    "tabOrder": 4
   },
   "visual": {
     "visualType": "card",
@@ -23,12 +23,12 @@
                       "Entity": "Registrations"
                     }
                   },
-                  "Property": "Electrified Share %"
+                  "Property": "Top Brand Share %"
                 }
               },
-              "queryRef": "Registrations.Electrified Share %",
-              "nativeQueryRef": "Electrified Share %",
-              "displayName": "Electrified Share %"
+              "queryRef": "Registrations.Top Brand Share %",
+              "nativeQueryRef": "Top Brand Share %",
+              "displayName": "Top Brand Share %"
             }
           ]
         }
@@ -41,7 +41,20 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Electrified share'"
+                  "Value": "'TOP BRAND SHARE'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

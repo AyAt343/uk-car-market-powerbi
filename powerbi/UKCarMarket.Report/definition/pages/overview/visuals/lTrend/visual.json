@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "lTrend",
   "position": {
-    "x": 16,
-    "y": 172,
-    "z": 7,
-    "width": 616,
-    "height": 228,
-    "tabOrder": 7
+    "x": 26,
+    "y": 340,
+    "z": 6,
+    "width": 694,
+    "height": 180,
+    "tabOrder": 6
   },
   "visual": {
     "visualType": "lineChart",
@@ -23,12 +23,12 @@
                       "Entity": "Date"
                     }
                   },
-                  "Property": "YearQuarter"
+                  "Property": "Year"
                 }
               },
-              "queryRef": "Date.YearQuarter",
-              "nativeQueryRef": "YearQuarter",
-              "displayName": "Quarter"
+              "queryRef": "Date.Year",
+              "nativeQueryRef": "Year",
+              "displayName": "Year"
             }
           ]
         },
@@ -60,7 +60,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Registrations by quarter'"
+                  "Value": "'Registrations by year'"
                 }
               }
             }

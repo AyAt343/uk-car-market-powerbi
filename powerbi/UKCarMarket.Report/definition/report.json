@@ -20,6 +20,16 @@
           "name": "UKCarMarketTheme.json",
           "path": "UKCarMarketTheme.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "hero-overview.jpg",
+          "path": "hero-overview.jpg",
+          "type": "Image"
+        },
+        {
+          "name": "hero-brand.jpg",
+          "path": "hero-brand.jpg",
+          "type": "Image"
         }
       ]
     }

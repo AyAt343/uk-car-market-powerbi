@@ -1,19 +1,19 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "slcYear",
+  "name": "lBrand",
   "position": {
-    "x": 1040,
-    "y": 8,
-    "z": 2,
-    "width": 224,
-    "height": 48,
-    "tabOrder": 2
+    "x": 26,
+    "y": 256,
+    "z": 6,
+    "width": 694,
+    "height": 190,
+    "tabOrder": 6
   },
   "visual": {
-    "visualType": "slicer",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -31,37 +31,36 @@
               "displayName": "Year"
             }
           ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "Registrations"
+                }
+              },
+              "queryRef": "Registrations.Registrations",
+              "nativeQueryRef": "Registrations",
+              "displayName": "Registrations"
+            }
+          ]
         }
       }
     },
     "objects": {
-      "data": [
+      "title": [
         {
           "properties": {
-            "mode": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Dropdown'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "header": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Year'"
+                  "Value": "'Registrations by year'"
                 }
               }
             }

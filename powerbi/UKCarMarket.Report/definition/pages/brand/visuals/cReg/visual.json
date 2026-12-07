@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "cEV",
+  "name": "cReg",
   "position": {
-    "x": 640,
-    "y": 68,
-    "z": 5,
-    "width": 296,
-    "height": 88,
-    "tabOrder": 5
+    "x": 26,
+    "y": 156,
+    "z": 2,
+    "width": 295,
+    "height": 84,
+    "tabOrder": 2
   },
   "visual": {
     "visualType": "card",
@@ -23,12 +23,12 @@
                       "Entity": "Registrations"
                     }
                   },
-                  "Property": "Battery Electric Share %"
+                  "Property": "Registrations (M)"
                 }
               },
-              "queryRef": "Registrations.Battery Electric Share %",
-              "nativeQueryRef": "Battery Electric Share %",
-              "displayName": "Battery Electric Share %"
+              "queryRef": "Registrations.Registrations (M)",
+              "nativeQueryRef": "Registrations (M)",
+              "displayName": "Registrations (M)"
             }
           ]
         }
@@ -41,7 +41,20 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Battery electric share'"
+                  "Value": "'REGISTRATIONS'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

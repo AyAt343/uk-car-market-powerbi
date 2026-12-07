@@ -1,67 +1,60 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "slcBrand",
+  "name": "cAvg",
   "position": {
-    "x": 1040,
-    "y": 8,
-    "z": 2,
-    "width": 224,
-    "height": 48,
-    "tabOrder": 2
+    "x": 959,
+    "y": 240,
+    "z": 5,
+    "width": 295,
+    "height": 84,
+    "tabOrder": 5
   },
   "visual": {
-    "visualType": "slicer",
+    "visualType": "card",
     "query": {
       "queryState": {
         "Values": {
           "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Brand"
+                      "Entity": "Registrations"
                     }
                   },
-                  "Property": "Brand"
+                  "Property": "Average per Year (M)"
                 }
               },
-              "queryRef": "Brand.Brand",
-              "nativeQueryRef": "Brand",
-              "displayName": "Brand"
+              "queryRef": "Registrations.Average per Year (M)",
+              "nativeQueryRef": "Average per Year (M)",
+              "displayName": "Average per Year (M)"
             }
           ]
         }
       }
     },
     "objects": {
-      "data": [
+      "title": [
         {
           "properties": {
-            "mode": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Dropdown'"
+                  "Value": "'AVERAGE PER YEAR'"
                 }
               }
             }
           }
         }
       ],
-      "header": [
+      "categoryLabels": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Brand'"
+                  "Value": "false"
                 }
               }
             }

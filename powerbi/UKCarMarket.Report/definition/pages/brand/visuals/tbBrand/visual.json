@@ -1,12 +1,12 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "tbTitle",
+  "name": "tbBrand",
   "position": {
-    "x": 16,
-    "y": 8,
+    "x": 26,
+    "y": 30,
     "z": 1,
-    "width": 1000,
-    "height": 48,
+    "width": 700,
+    "height": 90,
     "tabOrder": 1
   },
   "visual": {
@@ -19,11 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "UK Car Market - Brand Focus",
+                    "value": "BRAND FOCUS",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "20pt",
-                      "color": "#111827"
+                      "fontSize": "9pt",
+                      "color": "#2F7BFF"
                     }
                   }
                 ]
@@ -31,11 +31,23 @@
               {
                 "textRuns": [
                   {
-                    "value": "Pick a brand to see its quarterly trend, fuel mix and models",
+                    "value": "Brand detail",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "26pt",
+                      "color": "#F4F7FA"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reached by drilling through from the brand table  |  all models and fuels",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
-                      "color": "#6B7280"
+                      "color": "#96A4B2"
                     }
                   }
                 ]

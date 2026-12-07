@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "cYoY",
   "position": {
-    "x": 328,
-    "y": 68,
+    "x": 648,
+    "y": 156,
     "z": 4,
-    "width": 296,
-    "height": 88,
+    "width": 295,
+    "height": 84,
     "tabOrder": 4
   },
   "visual": {
@@ -41,7 +41,20 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Change vs last year'"
+                  "Value": "'CHANGE VS LAST YEAR'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

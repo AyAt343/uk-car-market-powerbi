@@ -96,6 +96,36 @@
 		summarizeBy: none
 		sourceColumn: FuelKey
 
+	measure 'Registrations 2025' = CALCULATE([Registrations], 'Date'[Year] = 2025)
+		formatString: #,0
+		displayFolder: Volume
+		description: Registrations in calendar year 2025, the last complete year in the data.
+
+	measure 'Average per Year' = AVERAGEX(VALUES('Date'[Year]), [Registrations])
+		formatString: #,0
+		displayFolder: Volume
+		description: Mean annual registrations across the years in the current filter context.
+
+	measure 'Top Brand Share %' = MAXX(ALLSELECTED('Brand'[Brand]), [Market Share %])
+		formatString: 0.0%
+		displayFolder: Share
+		description: Share of the largest brand in the current filter context.
+
+	measure 'Registrations (M)' = DIVIDE([Registrations], 1000000)
+		formatString: 0.0,,"M"
+		displayFolder: Display
+		description: Total registrations in millions, for headline cards.
+
+	measure 'Registrations 2025 (M)' = DIVIDE([Registrations 2025], 1000000)
+		formatString: 0.0,,"M"
+		displayFolder: Display
+		description: 2025 registrations in millions, for headline cards.
+
+	measure 'Average per Year (M)' = DIVIDE([Average per Year], 1000000)
+		formatString: 0.0,,"M"
+		displayFolder: Display
+		description: Average annual registrations in millions, for headline cards.
+
 	partition Registrations = m
 		mode: import
 		source =

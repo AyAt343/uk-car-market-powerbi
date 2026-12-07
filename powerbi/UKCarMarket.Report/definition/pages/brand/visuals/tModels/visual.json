@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
   "name": "tModels",
   "position": {
-    "x": 16,
-    "y": 412,
-    "z": 9,
-    "width": 1248,
-    "height": 292,
-    "tabOrder": 9
+    "x": 26,
+    "y": 462,
+    "z": 8,
+    "width": 1228,
+    "height": 232,
+    "tabOrder": 8
   },
   "visual": {
     "visualType": "tableEx",
@@ -28,7 +28,7 @@
               },
               "queryRef": "Model.Model",
               "nativeQueryRef": "Model",
-              "displayName": "Model"
+              "displayName": "MODEL"
             },
             {
               "field": {
@@ -59,21 +59,6 @@
               "queryRef": "Registrations.Model Share %",
               "nativeQueryRef": "Model Share %",
               "displayName": "Model Share %"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Registrations"
-                    }
-                  },
-                  "Property": "YoY %"
-                }
-              },
-              "queryRef": "Registrations.YoY %",
-              "nativeQueryRef": "YoY %",
-              "displayName": "YoY %"
             }
           ]
         }
@@ -104,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Models in this brand'"
+                  "Value": "'Models'"
                 }
               }
             }
