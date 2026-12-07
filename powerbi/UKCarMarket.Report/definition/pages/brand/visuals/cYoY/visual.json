@@ -23,12 +23,12 @@
                       "Entity": "Registrations"
                     }
                   },
-                  "Property": "YoY %"
+                  "Property": "YoY 2025 vs 2024 %"
                 }
               },
-              "queryRef": "Registrations.YoY %",
-              "nativeQueryRef": "YoY %",
-              "displayName": "YoY %"
+              "queryRef": "Registrations.YoY 2025 vs 2024 %",
+              "nativeQueryRef": "YoY 2025 vs 2024 %",
+              "displayName": "YoY 2025 vs 2024 %"
             }
           ]
         }
@@ -41,7 +41,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'CHANGE VS LAST YEAR'"
+                  "Value": "'CHANGE VS 2024'"
                 }
               }
             }

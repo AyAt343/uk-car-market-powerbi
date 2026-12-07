@@ -38,6 +38,11 @@ Applied in this order, from the published file to `fact_registrations.csv`:
 
 Result: 109,692 rows, 56,651,699 registrations, 2001 Q1 to 2026 Q2.
 
+2026 is a part year: it holds two quarters, 1,143,941 registrations. The year chart says so in
+its title, and the cards that need a fixed reference year use 2025, the last complete year. The
+brand table's change column compares 2025 with 2024 for that reason: a rolling year-on-year
+comparison over a part year would compare unlike periods.
+
 ## Derived columns
 
 - `FuelGroup` (in `dim_fuel.csv`) groups the published fuel types into Petrol, Diesel, Hybrid,
@@ -59,7 +64,7 @@ Nothing else is derived or imputed. No values were invented, estimated or adjust
 | --- | --- | --- |
 | fact_registrations.csv | quarter x brand x model x fuel | 109,692 |
 | dim_date.csv | one row per day, 2001-01-01 to 2026-06-30 | 9,312 |
-| dim_brand.csv | one row per make | 498 |
+| dim_brand.csv | one row per make, plus LogoUrl for the nine makes with a freely licensed logo | 498 |
 | dim_model.csv | one row per generic model | 2,889 |
 | dim_fuel.csv | one row per published fuel type | 11 |
 

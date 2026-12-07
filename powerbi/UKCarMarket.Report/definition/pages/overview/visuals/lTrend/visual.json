@@ -60,7 +60,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Registrations by year'"
+                  "Value": "'Registrations by year (2026 is a part year)'"
                 }
               }
             }

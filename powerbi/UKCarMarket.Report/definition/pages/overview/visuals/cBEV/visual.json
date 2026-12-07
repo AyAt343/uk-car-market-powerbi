@@ -1,6 +1,6 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
-  "name": "cAvg",
+  "name": "cBEV",
   "position": {
     "x": 959,
     "y": 240,
@@ -23,12 +23,12 @@
                       "Entity": "Registrations"
                     }
                   },
-                  "Property": "Average per Year (M)"
+                  "Property": "Battery Electric Share %"
                 }
               },
-              "queryRef": "Registrations.Average per Year (M)",
-              "nativeQueryRef": "Average per Year (M)",
-              "displayName": "Average per Year (M)"
+              "queryRef": "Registrations.Battery Electric Share %",
+              "nativeQueryRef": "Battery Electric Share %",
+              "displayName": "Battery Electric Share %"
             }
           ]
         }
@@ -41,7 +41,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'AVERAGE PER YEAR'"
+                  "Value": "'BATTERY ELECTRIC SHARE'"
                 }
               }
             }

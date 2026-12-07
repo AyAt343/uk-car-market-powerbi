@@ -101,10 +101,20 @@
 		displayFolder: Volume
 		description: Registrations in calendar year 2025, the last complete year in the data.
 
-	measure 'Average per Year' = AVERAGEX(VALUES('Date'[Year]), [Registrations])
+	measure 'Average per Year' = AVERAGEX(FILTER(VALUES('Date'[Year]), 'Date'[Year] <= 2025), [Registrations])
 		formatString: #,0
 		displayFolder: Volume
-		description: Mean annual registrations across the years in the current filter context.
+		description: Mean annual registrations over the complete years in the data, 2001 to 2025. The partial 2026 year is excluded.
+
+	measure 'Registrations 2024' = CALCULATE([Registrations], 'Date'[Year] = 2024)
+		formatString: #,0
+		displayFolder: Volume
+		description: Registrations in calendar year 2024, used as the comparison year for 2025.
+
+	measure 'YoY 2025 vs 2024 %' = DIVIDE([Registrations 2025] - [Registrations 2024], [Registrations 2024])
+		formatString: +0.0%;-0.0%
+		displayFolder: Volume
+		description: 2025 against 2024 for whatever is in context. Used in tables and cards, where a rolling year-on-year comparison would be misleading.
 
 	measure 'Top Brand Share %' = MAXX(ALLSELECTED('Brand'[Brand]), [Market Share %])
 		formatString: 0.0%

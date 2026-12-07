@@ -68,7 +68,8 @@ their quarter, which is what makes `SAMEPERIODLASTYEAR` work on quarterly data.
 | --- | --- |
 | Registrations | Sum of units in the current filter context |
 | Registrations LY | `SAMEPERIODLASTYEAR` on the date table |
-| YoY Change / YoY % | Difference and percentage against last year |
+| YoY Change / YoY % | Difference and percentage against the same period last year |
+| Registrations 2024 / YoY 2025 vs 2024 % | Fixed 2025-against-2024 comparison, used in the brand table and the brand page |
 | Average per Quarter | `AVERAGEX` over the quarters in view |
 | Market Share % | Share of the total, ignoring the brand filter (`ALLSELECTED`) |
 | Model Share % | Same idea at model level |
