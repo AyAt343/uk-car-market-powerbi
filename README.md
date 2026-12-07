@@ -17,7 +17,7 @@ UKCarMarket.pbip                     entry point - opens the project in Power BI
 UKCarMarket.SemanticModel/           TMDL semantic model (tables, relationships, DAX, Power Query)
 UKCarMarket.Report/                  PBIR report definition (pages, visuals, theme)
 data/                                cleaned CSVs + data/README.md with source, licence, rules
-docs/                                layout preview images
+docs/                                layout previews and a type specimen
 ```
 
 ## The data
@@ -49,7 +49,8 @@ A star schema. The fact table sits at one row per quarter, brand, model and fuel
                                      |
                      Fuel  <----------+---------->  Model
                   ------------                       ------------
-                  FuelKey, Fuel, FuelGroup           (same Model table as above)
+                  FuelKey, Fuel, FuelGroup           ModelKey, Model, BrandKey
+                                                     LogoUrl (Image URL category)
 ```
 
 Date is a daily calendar marked as the date table. Registration rows sit on the first day of
@@ -68,19 +69,26 @@ their quarter, which is what makes `SAMEPERIODLASTYEAR` work on quarterly data.
 | Brand Rank | `RANKX` over brands by registrations |
 | Battery Electric Registrations / Share % | BEV volume and its share |
 | Electrified Registrations / Share % | BEV + plug-in hybrid + hybrid combined |
+| Registrations 2025 | 2025 volume only, the last complete year in the data |
+| Average per Year | `AVERAGEX` over the years in view |
+| Top Brand Share % | `MAXX` of brand share, so a card can show the leader without a filter |
+| Registrations (M) / 2025 (M) / Average per Year (M) | The same numbers scaled to millions with a custom format, so cards read 55.5M instead of 55,507,758 |
 
 ## The report
 
-Page 1, **Market overview**: KPI band (registrations, change vs last year, BEV share,
-electrified share), registrations by quarter, registrations by fuel type, brands ranked.
-Page 2, **Brand focus**: the same KPI band for one brand, its quarterly trend against last year,
-its fuel mix, and its models. It also carries a drill-through binding, so a brand can be passed
-in from page 1.
+Page 1, **Market overview**: a hero band with the project title, four KPI cards (total
+registrations, 2025 registrations, top brand share, average per year), registrations by year,
+registrations by fuel type, and a brand table that carries brand logos through the Image URL
+data category.
+Page 2, **Brand focus**: the same layout for one brand, with its own hero strip, four KPI cards,
+registrations by year, its fuel mix, and its models. It carries a drill-through binding, so a
+brand is passed in from the brand table on page 1.
 
-Design: one accent colour (#0F3D5C) with tints and grey neutrals, Segoe UI throughout, one type
-scale, and the same 16 px margins and gutters on both pages. Everything is a native visual -
-cards, line, column, bar, table, slicer. No custom visuals, so the project opens without
-installing anything.
+Design: dark automotive palette (background #0A0D11, panels #12171D), one accent pair - electric
+blue #2F7BFF with amber #F5A524 for deltas - Segoe UI and Segoe UI Semibold only, a four-step
+type scale (26 / 11 / 10 / 9 pt), uppercase micro-labels, numbers right aligned, and the same
+26 px margins and 16 px gutters on both pages. Everything is a native visual: image, card, line
+chart, bar chart, table. No custom visuals, so the project opens without installing anything.
 
 ## How to open it
 
@@ -98,6 +106,9 @@ If you only want a single file to share, use File > Save as > `.pbix` in Desktop
   produced on a machine without it, so the report has not been opened in Desktop yet.
 - No screenshots of the report. `docs/` holds layout previews, which are drawings of the
   intended layout, not renders of the report.
+- Brand logos are loaded by URL from this repository, so they appear only when the repo is
+  public and the paths in `dim_brand.csv` resolve. Brands without a freely licensed logo show a
+  blank cell.
 
 ## Attribution
 
