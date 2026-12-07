@@ -1,0 +1,107 @@
+	table Registrations
+
+	measure 'Registrations' = SUM('Registrations'[Units])
+		formatString: #,0
+		displayFolder: Volume
+		description: New car registrations in the selected period.
+
+	measure 'Registrations LY' = CALCULATE([Registrations], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: #,0
+		displayFolder: Volume
+		description: Same period one year earlier.
+
+	measure 'YoY Change' = [Registrations] - [Registrations LY]
+		formatString: +#,0;-#,0
+		displayFolder: Volume
+		description: Change against the same period last year.
+
+	measure 'YoY %' = DIVIDE([YoY Change], [Registrations LY])
+		formatString: +0.0%;-0.0%
+		displayFolder: Volume
+		description: Year-on-year percentage change.
+
+	measure 'Average per Quarter' = AVERAGEX(VALUES('Date'[YearQuarter]), [Registrations])
+		formatString: #,0
+		displayFolder: Volume
+		description: Average registrations across the quarters in view.
+
+	measure 'Market Share %' = DIVIDE([Registrations], CALCULATE([Registrations], ALLSELECTED('Brand')))
+		formatString: 0.0%
+		displayFolder: Share
+		description: Share of the total in view, ignoring the brand filter.
+
+	measure 'Model Share %' = DIVIDE([Registrations], CALCULATE([Registrations], ALLSELECTED('Model')))
+		formatString: 0.0%
+		displayFolder: Share
+		description: Share of the total in view, ignoring the model filter.
+
+	measure 'Brand Rank' = RANKX(ALLSELECTED('Brand'[Brand]), [Registrations], , DESC, Dense)
+		formatString: #,0
+		displayFolder: Share
+		description: Position of the brand by registrations in the current selection.
+
+	measure 'Battery Electric Registrations' = CALCULATE([Registrations], 'Fuel'[FuelGroup] = "Battery electric")
+		formatString: #,0
+		displayFolder: Electrification
+		description: Registrations of battery electric cars.
+
+	measure 'Battery Electric Share %' = DIVIDE([Battery Electric Registrations], [Registrations])
+		formatString: 0.0%
+		displayFolder: Electrification
+		description: Battery electric share of registrations.
+
+	measure 'Electrified Registrations' = CALCULATE([Registrations], 'Fuel'[FuelGroup] IN {"Battery electric", "Plug-in hybrid", "Hybrid"})
+		formatString: #,0
+		displayFolder: Electrification
+		description: Battery electric, plug-in hybrid and hybrid registrations combined.
+
+	measure 'Electrified Share %' = DIVIDE([Electrified Registrations], [Registrations])
+		formatString: 0.0%
+		displayFolder: Electrification
+		description: Electrified share of registrations.
+
+	column Units
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Units
+		description: Number of cars first registered in the quarter.
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		summarizeBy: none
+		sourceColumn: DateKey
+		description: First day of the registration quarter.
+
+	column BrandKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		summarizeBy: none
+		sourceColumn: BrandKey
+
+	column ModelKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		summarizeBy: none
+		sourceColumn: ModelKey
+
+	column FuelKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		summarizeBy: none
+		sourceColumn: FuelKey
+
+	partition Registrations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_registrations.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DateKey", Int64.Type}, {"BrandKey", Int64.Type}, {"ModelKey", Int64.Type}, {"FuelKey", Int64.Type}, {"Units", Int64.Type}})
+				in
+				    Typed

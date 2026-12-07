@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "tBrands",
+  "position": {
+    "x": 16,
+    "y": 412,
+    "z": 9,
+    "width": 1248,
+    "height": 292,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Brand"
+                    }
+                  },
+                  "Property": "Brand"
+                }
+              },
+              "queryRef": "Brand.Brand",
+              "nativeQueryRef": "Brand",
+              "displayName": "Brand"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "Registrations"
+                }
+              },
+              "queryRef": "Registrations.Registrations",
+              "nativeQueryRef": "Registrations",
+              "displayName": "Registrations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "Market Share %"
+                }
+              },
+              "queryRef": "Registrations.Market Share %",
+              "nativeQueryRef": "Market Share %",
+              "displayName": "Market Share %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "YoY %"
+                }
+              },
+              "queryRef": "Registrations.YoY %",
+              "nativeQueryRef": "YoY %",
+              "displayName": "YoY %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Registrations"
+                  }
+                },
+                "Property": "Registrations"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Brands ranked by registrations'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "cYoY",
+  "position": {
+    "x": 328,
+    "y": 68,
+    "z": 4,
+    "width": 296,
+    "height": 88,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "YoY %"
+                }
+              },
+              "queryRef": "Registrations.YoY %",
+              "nativeQueryRef": "YoY %",
+              "displayName": "YoY %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Change vs last year'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+FuelKey,Fuel,FuelGroup
+1,Battery electric,Battery electric
+2,Diesel,Diesel
+3,Fuel cell electric,Other
+4,Gas,Other
+5,Hybrid electric (diesel),Hybrid
+6,Hybrid electric (petrol),Hybrid
+7,Other fuel types,Other
+8,Petrol,Petrol
+9,Plug-in hybrid electric (diesel),Plug-in hybrid
+10,Plug-in hybrid electric (petrol),Plug-in hybrid
+11,Range extended electric,Other

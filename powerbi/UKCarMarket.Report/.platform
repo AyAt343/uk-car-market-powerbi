@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "UKCarMarket"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3f0348b1-d3b7-5622-a7f6-943d90ce0932"
+  }
+}

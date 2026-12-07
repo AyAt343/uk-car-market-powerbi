@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "cElectrified",
+  "position": {
+    "x": 952,
+    "y": 68,
+    "z": 6,
+    "width": 296,
+    "height": 88,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "Electrified Share %"
+                }
+              },
+              "queryRef": "Registrations.Electrified Share %",
+              "nativeQueryRef": "Electrified Share %",
+              "displayName": "Electrified Share %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Electrified share'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

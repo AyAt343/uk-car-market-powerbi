@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "bBrandFuel",
+  "position": {
+    "x": 648,
+    "y": 172,
+    "z": 8,
+    "width": 616,
+    "height": 228,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fuel"
+                    }
+                  },
+                  "Property": "FuelGroup"
+                }
+              },
+              "queryRef": "Fuel.FuelGroup",
+              "nativeQueryRef": "FuelGroup",
+              "displayName": "Fuel"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Registrations"
+                    }
+                  },
+                  "Property": "Registrations"
+                }
+              },
+              "queryRef": "Registrations.Registrations",
+              "nativeQueryRef": "Registrations",
+              "displayName": "Registrations"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Registrations by fuel type'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

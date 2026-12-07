@@ -1,0 +1,15 @@
+relationship bae51c1f-accb-5cf8-85cc-2a7c6357e276
+	fromColumn: 'Registrations'.'BrandKey'
+	toColumn: 'Brand'.'BrandKey'
+
+relationship 2159e661-c1be-5b82-a59e-347ea71afa0e
+	fromColumn: 'Registrations'.'ModelKey'
+	toColumn: 'Model'.'ModelKey'
+
+relationship 3cf65489-6c01-5c84-9ec6-91bfaa1d09c2
+	fromColumn: 'Registrations'.'FuelKey'
+	toColumn: 'Fuel'.'FuelKey'
+
+relationship eb872dd2-ed7d-54f8-b0c6-44b39e7a0bc8
+	fromColumn: 'Registrations'.'DateKey'
+	toColumn: 'Date'.'DateKey'

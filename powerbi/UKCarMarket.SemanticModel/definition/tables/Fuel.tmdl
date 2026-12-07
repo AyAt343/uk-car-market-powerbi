@@ -1,0 +1,29 @@
+	table Fuel
+
+	column FuelKey
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: FuelKey
+
+	column Fuel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fuel
+		description: Fuel type exactly as published.
+
+	column FuelGroup
+		dataType: string
+		summarizeBy: none
+		sourceColumn: FuelGroup
+		description: Grouped fuel type used in the report: Petrol, Diesel, Hybrid, Plug-in hybrid, Battery electric, Other.
+
+	partition Fuel = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_fuel.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"FuelKey", Int64.Type}, {"Fuel", type text}, {"FuelGroup", type text}})
+				in
+				    Typed
